@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+	<section id="game.libretro.xemu">
+		<category id="system" label="30001" help="30002">
+			<group id="1">
+				<setting id="xemu_cpu_boost" type="string" label="30003" help="30004">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30005">enabled</option>
+							<option label="30006">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_hard_fpu" type="string" label="30007" help="30008">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30005">enabled</option>
+							<option label="30006">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_memory" type="string" label="30009" help="30010">
+					<level>0</level>
+					<default>64</default>
+					<constraints>
+						<options>
+							<option label="30011">64</option>
+							<option label="30012">128</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_network_backend" type="string" label="30013" help="30014">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30006">disabled</option>
+							<option label="30015">nat</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_skip_boot_anim" type="string" label="30016" help="30017">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30006">disabled</option>
+							<option label="30005">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_language" type="string" label="30018" help="30019">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30020">auto</option>
+							<option label="30021">english</option>
+							<option label="30022">japanese</option>
+							<option label="30023">german</option>
+							<option label="30024">french</option>
+							<option label="30025">spanish</option>
+							<option label="30026">italian</option>
+							<option label="30027">korean</option>
+							<option label="30028">chinese</option>
+							<option label="30029">portuguese</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_hdd_trim" type="string" label="30030" help="30031">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="video" label="30032" help="30033">
+			<group id="1">
+				<setting id="xemu_renderer" type="string" label="30034" help="30035">
+					<level>0</level>
+					<default>vulkan</default>
+					<constraints>
+						<options>
+							<option label="30036">vulkan</option>
+							<option label="30037">opengl</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_vk_fast_paths" type="string" label="30038" help="30039">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30020">auto</option>
+							<option label="30040">all</option>
+							<option label="30041">no_gpl</option>
+							<option label="30042">no_dyn</option>
+							<option label="30043">none</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_async_pipelines" type="string" label="30044" help="30045">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30006">disabled</option>
+							<option label="30005">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_video_aspect" type="string" label="30046" help="30047">
+					<level>0</level>
+					<default>16:9</default>
+					<constraints>
+						<options>
+							<option label="30048">4:3</option>
+							<option label="30049">16:9</option>
+							<option label="30050">letterbox</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_aspect_ratio" type="string" label="30051" help="30052">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30020">auto</option>
+							<option label="30048">4:3</option>
+							<option label="30049">16:9</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_overscan_crop" type="string" label="30053" help="30054">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30055">off</option>
+							<option label="30020">auto</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_surface_scale" type="string" label="30056" help="30057">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30058">1</option>
+							<option label="30059">2</option>
+							<option label="30060">3</option>
+							<option label="30061">4</option>
+							<option label="30062">5</option>
+							<option label="30063">6</option>
+							<option label="30064">7</option>
+							<option label="30065">8</option>
+							<option label="30066">9</option>
+							<option label="30067">10</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_scale_threshold" type="string" label="30068" help="30069">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30070">0</option>
+							<option label="30071">16</option>
+							<option label="30072">32</option>
+							<option label="30073">64</option>
+							<option label="30074">96</option>
+							<option label="30075">128</option>
+							<option label="30076">160</option>
+							<option label="30077">192</option>
+							<option label="30078">256</option>
+							<option label="30079">320</option>
+							<option label="30080">384</option>
+							<option label="30081">448</option>
+							<option label="30082">512</option>
+							<option label="30083">640</option>
+							<option label="30084">720</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_texture_upscaling" type="string" label="30085" help="30086">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30020">auto</option>
+							<option label="30087">nearest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_anisotropic_filtering" type="string" label="30088" help="30089">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30090">1</option>
+							<option label="30091">2</option>
+							<option label="30092">4</option>
+							<option label="30093">8</option>
+							<option label="30094">16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="debug" label="30095" help="30096">
+			<group id="1">
+				<setting id="xemu_mspf_overlay" type="string" label="30097" help="30098">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_prof_vcpu" type="string" label="30099" help="30100">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_prof_pfifo" type="string" label="30101" help="30102">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_prof_counters" type="string" label="30103" help="30104">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_prof_s2t" type="string" label="30105" help="30106">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_prof_surf" type="string" label="30107" help="30108">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_prof_pacing" type="string" label="30109" help="30110">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_prof_hdd" type="string" label="30111" help="30112">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_vk_internal_queue" type="string" label="30113" help="30114">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_vk_lost_report" type="string" label="30115" help="30116">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_fog_carry" type="string" label="30117" help="30118">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30020">auto</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_half_pixel_offset" type="string" label="30119" help="30120">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30070">disabled</option>
+							<option label="30121">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_native_2d_sampling" type="string" label="30122" help="30123">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30070">disabled</option>
+							<option label="30121">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="audio" label="30124" help="30125">
+			<group id="1">
+				<setting id="xemu_audio_thread" type="string" label="30126" help="30127">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30006">disabled</option>
+							<option label="30005">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_use_dsp" type="string" label="30128" help="30129">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30006">disabled</option>
+							<option label="30005">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_hrtf" type="string" label="30130" help="30131">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30005">enabled</option>
+							<option label="30006">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_vp_workers" type="string" label="30132" help="30133">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30020">0</option>
+							<option label="30134">1</option>
+							<option label="30135">2</option>
+							<option label="30136">4</option>
+							<option label="30137">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="controls" label="30138" help="30139">
+			<group id="1">
+				<setting id="xemu_rumble_p1" type="string" label="30140" help="30141">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30005">enabled</option>
+							<option label="30006">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_rumble_p2" type="string" label="30142" help="30143">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30005">enabled</option>
+							<option label="30006">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="chihiro" label="30144" help="30145">
+			<group id="1">
+				<setting id="xemu_chihiro_freeplay" type="string" label="30146" help="30147">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30005">enabled</option>
+							<option label="30006">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_chihiro_gun_aim" type="string" label="30148" help="30149">
+					<level>0</level>
+					<default>stick</default>
+					<constraints>
+						<options>
+							<option label="30150">mouse</option>
+							<option label="30151">stick</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_chihiro_stick_sensitivity" type="string" label="30152" help="30153">
+					<level>0</level>
+					<default>100</default>
+					<constraints>
+						<options>
+							<option label="30154">50</option>
+							<option label="30155">60</option>
+							<option label="30156">70</option>
+							<option label="30157">80</option>
+							<option label="30158">90</option>
+							<option label="30159">100</option>
+							<option label="30160">110</option>
+							<option label="30161">120</option>
+							<option label="30162">130</option>
+							<option label="30163">140</option>
+							<option label="30164">150</option>
+							<option label="30165">160</option>
+							<option label="30166">170</option>
+							<option label="30167">180</option>
+							<option label="30168">190</option>
+							<option label="30169">200</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_chihiro_crosshair" type="string" label="30170" help="30171">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30005">enabled</option>
+							<option label="30006">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_chihiro_steering" type="string" label="30172" help="30173">
+					<level>0</level>
+					<default>logarithmic</default>
+					<constraints>
+						<options>
+							<option label="30174">linear</option>
+							<option label="30175">logarithmic</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_chihiro_steering_effect" type="string" label="30176" help="30177">
+					<level>0</level>
+					<default>cubic</default>
+					<constraints>
+						<options>
+							<option label="30178">cubic</option>
+							<option label="30179">square</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_chihiro_steering_inner" type="string" label="30180" help="30181">
+					<level>0</level>
+					<default>25</default>
+					<constraints>
+						<options>
+							<option label="30182">5</option>
+							<option label="30183">10</option>
+							<option label="30184">15</option>
+							<option label="30185">20</option>
+							<option label="30186">25</option>
+							<option label="30187">30</option>
+							<option label="30188">35</option>
+							<option label="30189">40</option>
+							<option label="30190">45</option>
+							<option label="30154">50</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="xemu_chihiro_ffb" type="string" label="30191" help="30192">
+					<level>0</level>
+					<default>100</default>
+					<constraints>
+						<options>
+							<option label="30006">disabled</option>
+							<option label="30186">25</option>
+							<option label="30154">50</option>
+							<option label="30193">75</option>
+							<option label="30159">100</option>
+							<option label="30164">150</option>
+							<option label="30169">200</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+	</section>
+</settings>

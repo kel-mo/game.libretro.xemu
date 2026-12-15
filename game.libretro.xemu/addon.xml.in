@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="game.libretro.xemu"
 		name="Microsoft - Xbox / Sega Chihiro (xemu)"
-		version="0.8.136.0"
+		version="0.8.136.1"
 		provider-name="xemu-project team, Matt Borgerson">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>

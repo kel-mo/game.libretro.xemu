@@ -1,1 +1,1 @@
-xemu https://github.com/WizzardSK/xemu-libretro/archive/1495fccc77c8e0cef8348459270507f67c1fc22c.tar.gz
+xemu https://github.com/WizzardSK/xemu-libretro/archive/faefb7d80895381a5f0b9e9f54184db8422c1a7d.tar.gz
